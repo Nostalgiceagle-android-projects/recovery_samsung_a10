@@ -3,3 +3,6 @@ ro.product.board=universal7884B
 ro.board.platform=exynos5
 sys.usb.controller=13600000.dwc3
 ro.boot.bootdevice=13500000.dwmmc0
+
+# Enable ADB at Boot
+ro.adb.secure=0
